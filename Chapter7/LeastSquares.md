@@ -1218,7 +1218,7 @@ $(x_1,y_1), (x_2, y_2), \ldots, (x_n, y_n)$.
 ::::{prf:example}
 :label: Ex:LeastSquares:LineFit2
 
-The coefficients of the least-squares line $y = \hat{a}x  + \hat{b$ for the set of points
+The coefficients of the least-squares line $y = \hat{a}x  + \hat{b}$ for the set of points
 $(x_1,y_1), (x_2, y_2), \ldots, (x_n, y_n)$ are given by
 
 $$
